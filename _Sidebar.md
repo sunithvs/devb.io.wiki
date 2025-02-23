@@ -6,6 +6,11 @@
 * [Modules](Modules)
 * [Utilities](Utils)
 
+### Integrations
+* [Overview](Integrations)
+* [GitHub Integration](GitHub-Integration)
+  * [Adding Social Links](Adding-Socials-GitHub)
+
 ### Development
 * [Testing](Testing)
 

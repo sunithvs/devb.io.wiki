@@ -8,6 +8,10 @@ Welcome to the devb.io wiki!
 - [Modules](Modules)
 - [Utilities](Utils)
 
+### Integrations
+- [Integrations Overview](Integrations)
+- [GitHub Integration Guide](GitHub-Integration)
+
 ### Development
 - [Testing](Testing)
 
