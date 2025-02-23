@@ -1,30 +1,33 @@
-Welcome to the devb.io wiki!
+# Welcome to devb.io Documentation
 
-## Documentation Sections
+## Quick Navigation
 
-### Core Components
-- [API Documentation](API)
-- [Configuration](Config)
-- [Modules](Modules)
-- [Utilities](Utils)
+### Getting Started
+- [Getting Started Guide](01.-Getting-Started)
 
-### Integrations
-- [Integrations Overview](Integrations)
-- [GitHub Integration Guide](GitHub-Integration)
+### Platform Integrations
+- [Integrations Overview](02.-Integrations-Overview)
+- [GitHub Integration](02.-Integrations-GitHub)
+  - [Social Links Setup](02.1-GitHub-Social-Links)
+- [Medium Integration](02.-Integrations-Medium)
+- [LinkedIn Integration](02.-Integrations-LinkedIn)
 
-### Development
-- [Testing](Testing)
+### Technical Documentation
+- [Technical Overview](03.-Technical-Documentation)
+  - [API Documentation](03.1-API-Documentation)
+  - [Configuration](03.2-Configuration)
+  - [Modules](03.3-Modules)
+  - [Utilities](03.4-Utils)
+  - [Testing](03.5-Testing)
 
-## Project Structure
+## About devb.io
 
-```
-devb.io/
-├── api/          # FastAPI application and endpoints
-├── config/       # Configuration and settings
-├── data/         # Data storage
-├── docs/         # Generated documentation
-├── modules/      # Core functionality modules
-└── utils/        # Utility functions and helpers
-```
+devb.io is a platform that creates comprehensive developer profiles by integrating with various platforms like GitHub, Medium, and LinkedIn. We help developers showcase their:
 
-Each section's documentation provides detailed information about the component's purpose, structure, and usage. Click the links above to navigate to specific documentation pages.
+- 💻 Code Projects
+- ✍️ Technical Writing
+- 🎓 Professional Experience
+- 🔗 Social Presence
+
+## Update Schedule
+> **Note**: Profile updates happen weekly. Changes to your integrated profiles may take up to 1 week to appear on devb.io.
