@@ -10,6 +10,7 @@
 * [Overview](Integrations)
 * [GitHub Integration](GitHub-Integration)
   * [Adding Social Links](Adding-Socials-GitHub)
+* [Medium Integration](Medium-Integration)
 
 ### Development
 * [Testing](Testing)
